@@ -1,0 +1,42 @@
+[project]
+name = "text-classifier"
+authors = [
+    {name = "Samuel Grayson", email = "sam+pypi@samgrayson.me"},
+]
+version = "0.1.0"
+license = "MPL-2.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console :: Curses",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Documentation = "https://github.com/charmoniumQ/text-classifier/tree/main/README.md"
+Repository = "https://github.com/charmoniumQ/text-classifier"
+Issues = "https://github.com/charmoniumQ/text-classifier/issues"
+Changelog = "https://github.com/charmoniumQ/text-classifier/commits/main"
+
+[build-system]
+requires = ["uv_build>=0.9.17,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.19.0",
+    "pytest>=9.0.2",
+]
+
+[tool.mypy]
+strict = true
